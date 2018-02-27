@@ -34,9 +34,31 @@ La terminazione della riga segue la convenzione del file di testo Unix. I caratt
 Questo è più un problema per gli sviluppatori che lavorano in un ambiente Windows, ma in ogni caso assicurati che l'editor di testo sia configurato per salvare i file con interruzioni di riga Unix.
 
 ## Convenzione di denominazione
+Esistono molti stili di denominazione diversi. Essere in grado di riconoscere quale stile di denominazione viene utilizzato, indipendentemente da quello per cui sono utilizzati, aiuta l'utente.
+
+I seguenti stili di denominazione sono utilizzati in questo manuale:
+* lowercase: tutto minuscolo;
+* lower_case_with_underscores: tutto minuscolo con le parle separate dal carattere si sottolineatura;
+* UPPERCASE: tutto maiuscolo;
+UPPER_CASE_WITH_UNDERSCORES
+CapitalizedWords (or CapWords, CamelCase5, StudlyCaps)
+mixedCase (differs from CapitalizedWords by initial lowercase character!)
+
 ### Directories
+I nomi delle directories devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi delle directories vengono mappati con i nomi del `namespace` creando un collegamento biunivoco tra nome directory e namespace (o sub-namespace).
+
 ### Files
+I nomi dei files devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi dei files vengono principalmente mappati con i nomi delle classi creando un collegamento biunivoco tra nome del file e classe.
+
 ### Costanti
+Le costanti possono contenere caratteri alfanumerici e caratteri di sottolineatura. I numeri sono consentiti nei nomi delle costanti.
+
+Tutte le lettere utilizzate nel nome di una costante devono essere in maiuscolo, mentre tutte le parole nel nome di una costante devono essere separate da caratteri di sottolineatura. Questo include anche le costanti PHP predefinite come TRUE, FALSE e NULL.
+
+La definizione di costanti nell'ambito globale con la funzione `define` è consentita, ma fortemente scoraggiata.
+
+Le costanti devono essere ragionevolmente denominate in modo da indicare il loro scopo e contenuto.
+
 ### Variabili
 ### Funzioni
 ### Interfacce

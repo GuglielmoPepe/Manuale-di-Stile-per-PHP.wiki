@@ -33,3 +33,6 @@ La terminazione della riga segue la convenzione del file di testo Unix. I caratt
 
 Questo è più un problema per gli sviluppatori che lavorano in un ambiente Windows, ma in ogni caso assicurati che l'editor di testo sia configurato per salvare i file con interruzioni di riga Unix.
 
+## Convenzione di denominazione
+### Files
+

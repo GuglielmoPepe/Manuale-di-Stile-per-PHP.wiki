@@ -31,7 +31,7 @@ Il wrapping predefinito nella maggior parte degli strumenti interrompe la strutt
 ### Fine riga
 La terminazione della riga segue la convenzione del file di testo Unix. I caratteri di avanzamento riga sono rappresentati come numero ordinale 10 oppure come numero esadecimale 0x0A.
 
-Questo è più un problema per gli sviluppatori che lavorano in un ambiente Windows, ma in ogni caso assicurati che l'editor di testo sia configurato per salvare i file con interruzioni di riga Unix.
+Questo è più un problema per gli sviluppatori che lavorano in un ambiente Windows, ma in ogni caso assicurarsi che l'editor di testo sia configurato per salvare i file con interruzioni di riga Unix.
 
 ## Convenzione di denominazione
 Esistono molti stili di denominazione diversi. Essere in grado di riconoscere quale stile di denominazione viene utilizzato, indipendentemente da quello per cui sono utilizzati, aiuta l'utente.

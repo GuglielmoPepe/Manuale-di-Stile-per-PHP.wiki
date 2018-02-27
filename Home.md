@@ -45,10 +45,10 @@ I seguenti stili di denominazione sono utilizzati in questo manuale:
 * mixedCase: parole unite con la prima lettera in maiuscolo, eccetto la prima parola tutta in minuscolo;
 
 ### Directories
-I nomi delle directories devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi delle directories vengono mappati con i nomi del `namespace` creando un collegamento biunivoco tra nome directory e namespace (o sub-namespace).
+I nomi delle directories devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi delle directories vengono mappati con i nomi del `namespace`, creando un collegamento biunivoco tra nome directory e `namespace` (o `sub-namespace`).
 
 ### Files
-I nomi dei files devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi dei files vengono principalmente mappati con i nomi delle classi creando un collegamento biunivoco tra nome del file e classe.
+I nomi dei files devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi dei files vengono per lo più mappati con i nomi delle classi, creando un collegamento biunivoco tra nome del file e classe.
 
 ### Costanti
 Le costanti possono contenere caratteri alfanumerici e caratteri di sottolineatura. I numeri sono consentiti nei nomi delle costanti.

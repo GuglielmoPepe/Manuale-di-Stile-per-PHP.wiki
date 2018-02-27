@@ -8,11 +8,11 @@ I file devono essere salvati con la codifica Unicode (UTF-8). Il BOM (Byte Order
 La codifica può essere dichiarata usando `declare(encoding = 'utf-8');` nella parte superiore del file.
 
 ### Tags del codice PHP
-L'uso del tag esteso `<?php` era richiesto nel caso in cui un server non avesse avuto `short_open_tag` abilitato, anche se oggi questa esigenza risulta superata dopo che `PHP 5.4` ha reso sempre disponibile l'uso del tag conciso `<?=` indipendentemente dalla direttiva INI `short_open_tag`.
-
 L'aggiunta di una riga vuota dopo il tag esteso `<?php` migliora la leggibilità del codice.
 
 Il tag di chiusura PHP `?>` in un documento PHP é facoltativo per il parser PHP. Tuttavia, se utilizzato, qualsiasi spazio vuoto successivo al tag di chiusura, introdotto dallo sviluppatore, dall'utente o da un'applicazione FTP, può causare output indesiderati, errori PHP o, se questi ultimi vengono soppressi, pagine vuote. Per questo motivo, tutti i file PHP **DEVONO** omettere il tag di chiusura PHP e terminare con una singola riga vuota.
+
+L'uso del tag esteso `<?php echo` era richiesto nel caso in cui un server non avesse avuto `short_open_tag` abilitato, anche se oggi questa esigenza risulta superata dopo che `PHP 5.4` ha reso sempre disponibile l'uso del tag conciso `<?=` indipendentemente dalla direttiva INI `short_open_tag`.
 
 ### Indentazione
 Usare solo gli spazi, e non mescolarli con la tabulazione, aiuta ad evitare problemi con diff, patch, cronologia e annotazioni. L'uso degli spazi rende anche facile inserire una sub-indentazione a grana fine per l'allineamento tra le righe.

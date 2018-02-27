@@ -38,9 +38,9 @@ Esistono molti stili di denominazione diversi. Essere in grado di riconoscere qu
 
 I seguenti stili di denominazione sono utilizzati in questo manuale:
 * lowercase: tutto minuscolo;
-* lower_case_with_underscores: tutto minuscolo con le parole separate dal carattere si sottolineatura;
+* lower_case_with_underscores: tutto minuscolo con le parole separate dal carattere di sottolineatura;
 * UPPERCASE: tutto maiuscolo;
-* UPPER_CASE_WITH_UNDERSCORES: tutto maiuscolo con le parole separate dal carattere si sottolineatura;
+* UPPER_CASE_WITH_UNDERSCORES: tutto maiuscolo con le parole separate dal carattere di sottolineatura;
 * CapitalizedWords (o CapWords, CamelCase, StudlyCaps): parole unite con la prima lettera in maiuscolo;
 * mixedCase: parole unite con la prima lettera in maiuscolo, eccetto la prima parola tutta in minuscolo;
 

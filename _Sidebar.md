@@ -5,6 +5,7 @@
   * [Lunghezza massima delle righe](#lunghezza-massima-delle-righe) 
   * [Fine riga](#fine-riga)
 * [Convenzione di denominazione](#convenzione-di-denominazione)
+  * [Directories](#directories)
   * [Files](#files)
   * [Costanti](#costanti)
   * [Variabili](#variabili)

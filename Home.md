@@ -37,12 +37,12 @@ Questo è più un problema per gli sviluppatori che lavorano in un ambiente Wind
 Esistono molti stili di denominazione diversi. Essere in grado di riconoscere quale stile di denominazione viene utilizzato, indipendentemente da quello per cui sono utilizzati, aiuta l'utente.
 
 I seguenti stili di denominazione sono utilizzati in questo manuale:
-* lowercase: tutto minuscolo;
-* lower_case_with_underscores: tutto minuscolo con le parole separate dal carattere di sottolineatura;
-* UPPERCASE: tutto maiuscolo;
-* UPPER_CASE_WITH_UNDERSCORES: tutto maiuscolo con le parole separate dal carattere di sottolineatura;
-* CapitalizedWords (o CapWords, CamelCase, StudlyCaps): parole unite con la prima lettera in maiuscolo;
-* mixedCase: parole unite con la prima lettera in maiuscolo, eccetto la prima parola tutta in minuscolo;
+* `lowercase`: tutto minuscolo;
+* `lower_case_with_underscores`: tutto minuscolo con le parole separate dal carattere di sottolineatura;
+* `UPPERCASE`: tutto maiuscolo;
+* `UPPER_CASE_WITH_UNDERSCORES`: tutto maiuscolo con le parole separate dal carattere di sottolineatura;
+* `CapitalizedWords` (detto anche `CapWords`, `CamelCase`, `StudlyCaps`): parole unite con la prima lettera in maiuscolo;
+* `mixedCase`: parole unite con la prima lettera in maiuscolo, eccetto la prima parola tutta in minuscolo;
 
 ### Directories
 I nomi delle directories devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi delle directories vengono mappati con i nomi del `namespace`, creando un collegamento biunivoco tra nome directory e `namespace` (o `sub-namespace`).
@@ -76,7 +76,28 @@ $person = new Person();
 
 ```
 
+Le variabili globali sono fortemente scoraggiate.
+
+
 ### Funzioni
+I nomi delle funzioni possono contenere solo caratteri alfanumerici. I caratteri di sottolineatura non sono consentiti. I numeri sono consentiti nei nomi delle funzioni ma sono scoraggiati nella maggior parte dei casi.
+
+I nomi delle funzioni devono sempre iniziare con una lettera minuscola. Quando il nome di una funzione è composto da più di una parola, la prima lettera di ogni nuova parola deve essere in maiuscolo (formattazione `mixedCase`).
+
+La verbosità è generalmente incoraggiata. I nomi delle funzioni dovrebbero essere prolissi quanto è pratico per descrivere pienamente il loro scopo e comportamento.
+
+Questi sono esempi di nomi accettabili per le funzioni:
+```php
+
+function longFunctionName()
+{
+
+}
+
+```
+
+Le funzioni globali sono fortemente scoraggiate.
+
 ### Interfacce
 ### Classi astratte
 ### Classi

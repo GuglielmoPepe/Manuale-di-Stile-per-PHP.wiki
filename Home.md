@@ -38,11 +38,11 @@ Esistono molti stili di denominazione diversi. Essere in grado di riconoscere qu
 
 I seguenti stili di denominazione sono utilizzati in questo manuale:
 * lowercase: tutto minuscolo;
-* lower_case_with_underscores: tutto minuscolo con le parle separate dal carattere si sottolineatura;
+* lower_case_with_underscores: tutto minuscolo con le parole separate dal carattere si sottolineatura;
 * UPPERCASE: tutto maiuscolo;
-UPPER_CASE_WITH_UNDERSCORES
-CapitalizedWords (or CapWords, CamelCase5, StudlyCaps)
-mixedCase (differs from CapitalizedWords by initial lowercase character!)
+* UPPER_CASE_WITH_UNDERSCORES: tutto maiuscolo con le parole separate dal carattere si sottolineatura;
+* CapitalizedWords (o CapWords, CamelCase, StudlyCaps): parole unite con la prima lettera in maiuscolo;
+* mixedCase: parole unite con la prima lettera in maiuscolo, eccetto la prima parola tutta in minuscolo;
 
 ### Directories
 I nomi delle directories devono contenere solo caratteri alfanumerici ed essere in minuscolo. Ciò è dovuto al fatto che i nomi delle directories vengono mappati con i nomi del `namespace` creando un collegamento biunivoco tra nome directory e namespace (o sub-namespace).

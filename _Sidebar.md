@@ -1,0 +1,5 @@
+* [Formattazione dei file PHP](#formattazione-dei-file-php)
+  * [Tags del codice PHP](#tags-del-codice-php)
+  * [Indentazione](#indentazione)
+  * [Lunghezza massima delle righe](#lunghezza-massima-delle-righe) 
+  * [Fine riga](#fine-riga) 

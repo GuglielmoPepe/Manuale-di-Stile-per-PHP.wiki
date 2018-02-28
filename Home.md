@@ -182,7 +182,7 @@ $sql = "SELECT `id`, `name` from `people` "
 ```
 
 Questa sintassi è preferibile rispetto agli apostrofi di escape poiché è molto più facile da leggere.
-Sempre per la leggibilità sono da evitarsi le stringhe contenenti sostituzioni di variabili, preferendo piuttosto la concatenazione di stringhe.
+Sempre per migliorare la leggibilità, sono da evitarsi le stringhe contenenti sostituzioni di variabili, preferendo piuttosto la concatenazione di stringhe.
 
 ```php
 // Poco chiaro
@@ -193,7 +193,7 @@ $string = "Hello {$name}, welcome back!";
 $string = "Hello ${name}, welcome back!";
 
 // Molto meglio
-$string = 'Hello' . $name . ', welcome back!';
+$string = 'Hello ' . $name . ', welcome back!';
 ```
 Le stringhe devono essere concatenate utilizzando l'operatore `.`. L'operatore di concatenzione `.` deve essere sempre preceduto e seguito da uno spazio per migliorare la leggibilità. Esempio:
 

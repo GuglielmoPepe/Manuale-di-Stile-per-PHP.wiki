@@ -164,3 +164,56 @@ public function longMethodName()
 }
 
 ```
+
+## Stili per la codifica
+
+### Stringhe
+Le stringhe letterali, quelle che non contengono sostituzioni di variabili, devono essere delimitate dall'apostrofo o "virgoletta singola". Esempio:
+
+```php
+$string = 'example string';
+```
+
+Quando una stringa letterale contiene apostrofi deve essere delimitata con le virgolette. Questo è particolarmente utile per le istruzioni SQL. Esempio:
+
+```php
+$sql = "SELECT `id`, `name` from `people` "
+     . "WHERE `name`='Mickey' OR `name`='Minnie'";
+```
+
+Questa sintassi è preferibile rispetto agli apostrofi di escape poiché è molto più facile da leggere.
+Sempre per la leggibilità sono da evitarsi le stringhe contenenti sostituzioni di variabili, preferendo piuttosto la concatenazione di stringhe.
+
+```php
+// Poco chiaro
+$string = "Hello $name, welcome back!";
+
+$string = "Hello {$name}, welcome back!";
+
+$string = "Hello ${name}, welcome back!";
+
+// Molto meglio
+$string = 'Hello' . $name . ', welcome back!';
+```
+Le stringhe devono essere concatenate utilizzando l'operatore `.`. L'operatore di concatenzione `.` deve essere sempre preceduto e seguito da uno spazio per migliorare la leggibilità. Esempio:
+
+```php
+$string = 'Mickey' . ' ' . 'Mouse';
+```
+Quando si concatenano le stringhe con l'operatore `.`, si consiglia di suddividere l'istruzione in più righe per migliorare la leggibilità. In questi casi, ogni riga successiva deve essere riempita con uno spazio bianco tale che l'operatore di concatenazione `.` sia allineato all'operatore di assegnazione `=`. Esempio:
+
+```php
+$sql = "SELECT `id`, `name` from `people` "
+     . "WHERE `name`='Mickey' OR `name`='Minnie'";
+     . "ORDER BY `name` ASC ";
+```
+
+
+
+
+
+
+
+
+
+

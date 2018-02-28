@@ -108,6 +108,12 @@ I nomi delle interfacce si mappano direttamente ai files in cui sono memorizzate
 Se il nome di un'interfaccia è composto da più di una parola, la prima lettera di ogni nuova parola deve essere in maiuscolo (CapitalizedWords). Non sono consentite lettere maiuscole successive, ad es. un'interfaccia "FilePDF" non è consentita mentre "FilePdf" è accettabile.
 
 
+### Traits
+I nomi dei traits si mappano direttamente ai files in cui sono memorizzate. I nomi dei traits possono contenere solo caratteri alfanumerici. I numeri sono consentiti nei nomi dei traits, ma sono scoraggiati nella maggior parte dei casi.
+
+Se il nome di un trait è composto da più di una parola, la prima lettera di ogni nuova parola deve essere in maiuscolo (CapitalizedWords). Non sono consentite lettere maiuscole successive, ad es. un trait "FilePDF" non è consentita mentre "FilePdf" è accettabile.
+
+
 ### Classi astratte
 I nomi delle classi astratte si mappano direttamente ai files in cui sono memorizzate. I nomi delle classi astratte possono contenere solo caratteri alfanumerici. I numeri sono consentiti nei nomi delle classi astratte, ma sono scoraggiati nella maggior parte dei casi.
 

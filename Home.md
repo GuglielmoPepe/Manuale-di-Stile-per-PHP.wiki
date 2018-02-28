@@ -208,9 +208,29 @@ $sql = "SELECT `id`, `name` from `people` "
      . "ORDER BY `name` ASC ";
 ```
 
+### Arrays
+Per la dichiarazione di un array usare sempre la sintassi concisa.
 
+Si consiglia di evitare l'uso di numeri negativi come indici di un array a causa di problemi che possono insorgere con alcune funzioni della libreria standard di PHP.
 
+Per migliorare la leggibilità del codice è consigliato far seguire dopo ogni delimitatore `,` di elemento uno spazio. Esempio:
+```php
+$arr = ['Mickey', 'Minnie', 1, 2, 3];
+```
+Per migliorare la leggibilità del codice è consigliato far precedere e seguire da uno spazio l'operatore si associazione `=>` di un valore ad una chiave negli array associativi. Esempio:
+ 
+```php
+$arr = ['firstKey'  => 'firstValue', 'secondKey' => 'secondValue'];
+```
 
+Negli arrays suddivisi su più righe, l'elemento iniziale dell'array deve essere posizionato sulla riga seguente a quella della dichiarazione dell'array. In tal caso, dovrebbe essere riempito a un livello di rientro maggiore della riga contenente la dichiarazione dell'array e tutte le linee successive dovrebbero avere lo stesso rientro. La parentesi di chiusura deve essere su una propria riga allo stesso livello di indentazione della riga contenente la dichiarazione dell'array. Gli operatori di associazione di valore ad una chiave vanno allineati al fine di migliorare la leggibilità. Esempio:
+```php
+$arr = [
+    'firstKey'  => 'firstValue', 
+    'secondKey' => 'secondValue',
+];
+```
+Negli arrays suddivisi su più righe, si consiglia di utilizzare una virgola finale per l'ultimo elemento nell'array. Questo riduce al minimo la possibilità che si verifichino errori di analisi a causa di una virgola mancante per l'aggiunta di nuovi elementi.
 
 
 

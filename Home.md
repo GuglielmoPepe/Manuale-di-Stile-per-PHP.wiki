@@ -86,7 +86,7 @@ I nomi delle funzioni devono sempre iniziare con una lettera minuscola. Quando i
 
 La verbosità è generalmente incoraggiata. I nomi delle funzioni dovrebbero essere prolissi quanto è pratico per descrivere pienamente il loro scopo e comportamento.
 
-Questi sono esempi di nomi accettabili per le funzioni:
+Questo è un esempio di nome accettabile per una funzione:
 ```php
 
 function longFunctionName()
@@ -98,9 +98,27 @@ function longFunctionName()
 
 Le funzioni globali sono fortemente scoraggiate.
 
+### Namespaces
+I nomi dei namespace si mappano direttamente alle directories. I nomi dei namespace possono contenere solo caratteri alfanumerici. I numeri sono consentiti nei nomi dei namespace, ma sono scoraggiati nella maggior parte dei casi.
+
+
 ### Interfacce
+I nomi delle interfacce si mappano direttamente ai files in cui sono memorizzate. I nomi delle interfacce possono contenere solo caratteri alfanumerici. I numeri sono consentiti nei nomi delle interfacce, ma sono scoraggiati nella maggior parte dei casi.
+
+Se il nome di un'interfaccia è composto da più di una parola, la prima lettera di ogni nuova parola deve essere in maiuscolo (CapitalizedWords). Non sono consentite lettere maiuscole successive, ad es. un'interfaccia "FilePDF" non è consentita mentre "FilePdf" è accettabile.
+
+
 ### Classi astratte
+I nomi delle classi astratte si mappano direttamente ai files in cui sono memorizzate. I nomi delle classi astratte possono contenere solo caratteri alfanumerici. I numeri sono consentiti nei nomi delle classi astratte, ma sono scoraggiati nella maggior parte dei casi.
+
+Se il nome di una classe astratta è composto da più di una parola, la prima lettera di ogni nuova parola deve essere in maiuscolo (CapitalizedWords). Non sono consentite lettere maiuscole successive, ad es. una classe astratta "FilePDF" non è consentita mentre "FilePdf" è accettabile.
+
 ### Classi
+I nomi delle classi si mappano direttamente ai files in cui sono memorizzate. I nomi delle classi possono contenere solo caratteri alfanumerici. I numeri sono consentiti nei nomi delle classi, ma sono scoraggiati nella maggior parte dei casi.
+
+Se il nome di una classe è composto da più di una parola, la prima lettera di ogni nuova parola deve essere in maiuscolo (CapitalizedWords). Non sono consentite lettere maiuscole successive, ad es. una classe astratta "FilePDF" non è consentita mentre "FilePdf" è accettabile.
+
+
 ### Costanti di classe
 ### Proprietà
 ### Metodi

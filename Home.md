@@ -217,7 +217,7 @@ Per migliorare la leggibilità del codice è consigliato far seguire dopo ogni d
 ```php
 $arr = ['Mickey', 'Minnie', 1, 2, 3];
 ```
-Per migliorare la leggibilità del codice è consigliato far precedere e seguire da uno spazio l'operatore si associazione `=>` di un valore ad una chiave negli array associativi. Esempio:
+Per migliorare la leggibilità del codice è consigliato far precedere e seguire da uno spazio l'operatore di associazione `=>` di un valore ad una chiave negli array associativi. Esempio:
  
 ```php
 $arr = ['firstKey'  => 'firstValue', 'secondKey' => 'secondValue'];
